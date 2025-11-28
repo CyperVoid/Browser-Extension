@@ -1,0 +1,78 @@
+# Browser Extension Security – Interview Questions and Answers
+
+## 1. How can browser extensions pose security risks?
+Browser extensions can become a security threat when they request excessive permissions or are developed by untrusted sources. Malicious extensions may:
+- Track browsing activity
+- Capture sensitive information such as login sessions
+- Inject ads or redirect websites
+- Modify website content without consent
+- Use system resources for unauthorized tasks (e.g., crypto-mining)
+
+---
+
+## 2. What permissions should raise suspicion?
+The following permissions can be suspicious, especially when the extension does not clearly need them:
+- "Read and change all your data on the websites you visit"
+- "Read your browsing history"
+- "Access to clipboard"
+- "Access to file system"
+- "Run in the background"
+If the purpose of the extension does not justify these permissions, it may be unsafe.
+
+---
+
+## 3. How to safely install browser extensions?
+- Install only from trusted official stores (e.g., Chrome Web Store, Firefox Add-ons)
+- Check the number of downloads, ratings, and user reviews
+- Verify the developer or company behind the extension
+- Read the requested permissions before installing
+- Avoid cracked or modified extensions from unknown websites
+
+---
+
+## 4. What is extension sandboxing?
+Sandboxing isolates browser extensions from the core system and other applications.  
+It ensures that:
+- Extensions run in a restricted environment
+- They cannot directly access the operating system
+- Untrusted extensions have limited interaction with web pages and browser data
+Sandboxing helps minimize the damage even if a vulnerability exists.
+
+---
+
+## 5. Can extensions steal passwords?
+Yes. If an extension receives permission to read data from webpages or access the clipboard, it can capture typed credentials or stored login information.  
+Some malicious extensions steal cookies or authentication tokens to hijack sessions without needing the actual password.
+
+---
+
+## 6. How to update extensions securely?
+- Enable automatic extension updates in the browser
+- Install extensions only from trusted marketplaces so updates are verified
+- Review update logs or release notes if available
+- Recheck permissions after an update, since some updates may introduce new permissions
+
+---
+
+## 7. Difference between extensions and plugins?
+
+| Feature | Extensions | Plugins |
+|---------|------------|---------|
+| Purpose | Add functionality directly to the browser interface | Support web content formats like Flash, Java, or video players |
+| Installation | Through browser extension stores | Separate installation packages |
+| Security | Sandboxed and permission-based | Historically more vulnerable and phased out |
+| Current usage | Widely used today | Mostly deprecated in modern browsers |
+
+---
+
+## 8. How to report malicious extensions?
+- Use the reporting option on the browser’s extension store page (e.g., “Report Abuse” on Chrome Web Store)
+- Provide details such as:
+  - Suspicious behaviors
+  - Unexpected permissions
+  - Reviews from other users reporting abuse
+- Optionally report to:
+  - Browser security teams (Google, Mozilla, Microsoft)
+  - Organizational IT/security team if used on a workplace device
+
+---
